@@ -1,0 +1,37 @@
+  [
+    {
+      "productId": "P001",
+      "productName": "Wireless Bluetooth Headphones",
+      "price": 49.99,
+      "availableQuantity": 120,
+      "image": "https://www.amazon.com/Rythflo-Bluetooth-Headphones-Wireless-Sweatproof/dp/B0B7L5J1QV"
+    },
+    {
+      "productId": "P002",
+      "productName": "Ergonomic Office Chair",
+      "price": 159.0,
+      "availableQuantity": 35,
+      "image": "https://www.amazon.com/Qulomvs-Ergonomic-Footrest-Adjustable-Executive/dp/B0BLSCSRS5"
+    },
+    {
+      "productId": "P003",
+      "productName": "Smart LED TV 43\"",
+      "price": 379.99,
+      "availableQuantity": 22,
+      "image": "https://www.amazon.com/Roku-Brilliant-Automatic-Brightness-Streaming/dp/B0CLFSWK9V"
+    },
+    {
+      "productId": "P004",
+      "productName": "Electric Kettle 1.5L",
+      "price": 24.5,
+      "availableQuantity": 88,
+      "image": "https://www.amazon.com/Mueller-Electric-SpeedBoil-Automatic-Borosilicate/dp/B0CVCFYGYN"
+    },
+    {
+      "productId": "P005",
+      "productName": "Gaming Mouse with RGB Lighting",
+      "price": 29.99,
+      "availableQuantity": 75,
+      "image": "https://www.amazon.com/Wireless-Honeycomb-Rechargeable-Adjustable-Computers/dp/B0CJNR6211"
+    }
+  ]
